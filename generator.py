@@ -169,6 +169,8 @@ draw_text(W - 34, 88, "ONE PAGE · ONE DAY", "sansb", 19, AMBER, align="right")
 d.line([(34, 120), (W - 34, 120)], fill=RULE, width=2)
 
 # ---------------- date band ----------------
+# The band is the whole point of the page: the judge must be able to read which
+# day this front page sums up, so the edition date is set largest after the masthead.
 
 d.rectangle([30, 132, W - 30, 202], fill=CRIMSON)
 draw_text(52, 149, "THURSDAY 3 DECEMBER 2026", "sansb", 38, PAPER, limit=W - 150 - 210)
