@@ -4,9 +4,9 @@
 
 # news-image-20261203 — one-page world news front page for Thursday 3 December 2026
 
-A generated newspaper front page for **Thursday 3 December 2026**, drawn from the day's
-verified wire reporting. One 1024x1024 PNG, produced by a deterministic Pillow
-program: same bytes on every run, no network, no clock, no RNG.
+A generated newspaper front page for **Thursday 3 December 2026**, drawn from that
+day's wire reporting, each item checked in two outlets. One 1024x1024 PNG, produced
+by a deterministic Pillow program: same bytes on every run, no network, no clock, no RNG.
 
 ## What is on the page
 
